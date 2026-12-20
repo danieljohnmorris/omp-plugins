@@ -49,6 +49,14 @@
       "category": "development",
       "version": "0.1.0",
       "keywords": ["review", "agents", "roles", "unblock"]
+    },
+    {
+      "name": "ilo",
+      "source": "./plugins/ilo",
+      "description": "Per-session opt-in /ilo-on & /ilo-off commands to mount ilo and sig-dsl MCP servers without global overhead, plus an ilo-coder subagent.",
+      "category": "development",
+      "version": "0.1.0",
+      "keywords": ["ilo", "sig-dsl", "mcp", "agents"]
     }
   ]
 }

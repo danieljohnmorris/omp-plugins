@@ -16,6 +16,7 @@ Restart omp after installing: extension modules load at startup.
 | [`thermal-gate`](plugins/thermal-gate) | Holds requests to a hot DGX Spark cluster until it cools, and refuses new Sparks subagents while Machinist is busy. |
 | [`jev-router`](plugins/jev-router) | Routes each turn to a model, and each delegated task to an agent, from a Jev classification plus live provider quota. |
 | [`roles`](plugins/roles) | `pr-reviewer` and `unblocker` subagents on the `review` and `unblock` model roles. |
+| [`ilo`](plugins/ilo) | Per-session opt-in `/ilo-on` & `/ilo-off` commands for `ilo` and `sig-dsl` MCP servers, plus the `ilo-coder` subagent. |
 
 These plugins were previously separate repositories (`omp-effort`, `omp-omarchy-theme`, `omp-thermal-gate`, `omp-jev-router`). Their history is preserved here under `plugins/<name>`.
 

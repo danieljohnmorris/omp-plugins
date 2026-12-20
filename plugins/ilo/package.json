@@ -1,0 +1,14 @@
+{
+  "name": "omp-ilo",
+  "version": "0.1.0",
+  "description": "omp extension: per-session opt-in /ilo-on & /ilo-off commands for ilo and sig-dsl MCP servers, plus optional ilo-coder subagent",
+  "type": "module",
+  "main": "index.ts",
+  "omp": {
+    "extensions": ["./index.ts"]
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test"
+  }
+}
