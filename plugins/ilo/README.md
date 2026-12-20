@@ -16,7 +16,7 @@ Nothing is auto-enabled at startup. Keep `ilo` and `sig-dsl` disabled in `~/.omp
 
 | Agent | Model | Use |
 | --- | --- | --- |
-| `ilo-coder` | `@ilo`, else `sparks-ilo/ilo-14b-v26.10` | Write and verify `.@` scripts with `ilo check --strict` and inline `test` blocks without switching your main session model. |
+| `ilo-coder` | `@ilo`, else `sparks-ilo/ilo-qwen3-30b-a3b` | Write and verify `.@` scripts with `ilo check --strict` and inline `test` blocks without switching your main session model. |
 
 ## Install
 
@@ -55,4 +55,4 @@ omp plugin link /path/to/omp-plugins/plugins/ilo
 }
 ```
 
-3. (Optional) To use `ilo-coder` or `omp --model ilo-14b-v26.10` with a Sparks-hosted `ilo` LoRA, add the `sparks-ilo` provider to `~/.omp/agent/models.yml` (outside any managed block) or map `modelRoles.ilo` in `~/.omp/agent/config.yml`.
+3. (Optional) To use `ilo-coder` or `omp --model sparks-ilo/ilo-qwen3-30b-a3b` with a Sparks-hosted `ilo` LoRA, add the `sparks-ilo` provider to `~/.omp/agent/models.yml` (outside any managed block) or map `modelRoles.ilo` in `~/.omp/agent/config.yml`.

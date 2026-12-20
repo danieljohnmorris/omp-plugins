@@ -1,9 +1,9 @@
 ---
 name: ilo-coder
-description: "Write, verify, and test concise .@ ilo scripts on the fine-tuned sparks-ilo/ilo-14b-v26.10 model"
+description: "Write, verify, and test concise .@ ilo scripts on the fine-tuned sparks-ilo/ilo-qwen3-30b-a3b model"
 tools: read, grep, glob, bash
 spawns: false
-model: "@ilo, sparks-ilo/ilo-14b-v26.10"
+model: "@ilo, sparks-ilo/ilo-qwen3-30b-a3b"
 ---
 
 Write valid, concise `.@` `ilo` programs for the assigned task. Prefer zero-prose `.@` with inline `test` blocks covering edge cases.
